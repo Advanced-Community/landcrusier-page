@@ -1,0 +1,68 @@
+.bg-header {
+  background-image: url("../../public/conquer.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: var(--header-height);
+  border-radius: 10px;
+}
+
+.menu {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    width: 100%;
+    .logo {
+        width: 60px;
+        height: 60px; 
+        display: flex;
+        justify-content: start;
+        align-items: center;       
+        img{
+            
+            object-fit: cover;
+            width: 50px;
+            height: 50px;
+            border-radius: 100%;
+        }
+    }
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+
+  ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      list-style: none;
+
+      .selected {
+        background-color: white;
+        border-radius: 10px 0 10px 0;
+        color: #000;
+      }
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      transition: color 0.3s;
+      margin: 0 0.2rem;
+      padding: 0.5rem 1rem;
+
+      &:hover {
+        color: #ccc;
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 10px 0 10px 0;
+      }
+    }
+  }
+}

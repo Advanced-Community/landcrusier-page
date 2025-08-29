@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  --header-height: 30rem;
+  --nav-font-size: 1.2rem;
+  --nav-font-family: "Lexend Giga", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: "Source Serif 4", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  display: grid;
+  grid-template-rows: 1fr 2fr 0.3fr;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #161616;
+  color: white;
+  padding: 1rem;
+  height: calc(100px + var(--header-height));
+  max-height: 700px;
+  text-align: center;
+  font-family: var(--nav-font-family);
+  font-size: var(--nav-font-size);
+}
+
+main {
+  padding: 1rem;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}

@@ -1,0 +1,24 @@
+@media screen and (width < 1024px) {
+  header {
+    align-items: center;
+    height: 60px;
+    padding: 0 1rem;
+  }
+  
+    .bg-header {
+    display: none;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu{
+    display: flex;
+  }
+}
